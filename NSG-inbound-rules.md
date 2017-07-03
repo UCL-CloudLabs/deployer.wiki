@@ -1,6 +1,6 @@
 When configuring a new VM in Azure for deploying a webapp, new inbound rules need to be created.
 
-When VMs are created, they are automatically associated to a Network Security Group, where VM access is configured. By default they only have one rule for SSH connection on port 22. However websites will need two more inbound rules to be set up. This can be done from the portal, but in order to automate this, we can add them to the automation script:
+When VMs are created, they are automatically associated to a Network Security Group, where VM access is configured. By default they only have one rule for SSH connection on port 22. However websites will need two more inbound rules to be set up in order for users to access the deployed webapp. This can be done from the portal, but in order to automate this, we can add them to the automation script:
 
 ```json
 [...]
