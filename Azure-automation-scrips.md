@@ -1,0 +1,1 @@
+All resources created in Azure can be redeployed using the Python SDK with their JSON automation templates. These contain all details about the VM settings, Network Security Group, etc. They can be found in the portal's menu of each resource group.
